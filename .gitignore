@@ -28,3 +28,7 @@ Thumbs.db
 
 # cache
 .cache/
+.replit-artifact/
+artifact.toml
+.env
+.env.*
