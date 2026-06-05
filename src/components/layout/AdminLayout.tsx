@@ -4,7 +4,8 @@ import { useAdmin } from "../../context/AdminContext";
 import {
   LayoutDashboard, Users, BookOpen, BarChart3, Settings,
   LogOut, GraduationCap, Shield, Bell, ChevronRight,
-  FileText, Award, TrendingUp, MessageSquare, Menu, X
+  FileText, Award, TrendingUp, MessageSquare, Menu, X,
+  Home
 } from "lucide-react";
 
 interface AdminLayoutProps { children: ReactNode; }
@@ -100,6 +101,15 @@ export function AdminLayout({ children }: AdminLayoutProps) {
             </div>
           </div>
         </div>
+        <a
+          href="https://skylent-main.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="w-full flex items-center gap-2 text-sm text-slate-500 hover:text-emerald-400 px-3 py-2 rounded-lg hover:bg-emerald-500/10 transition-colors mb-2"
+        >
+          <Home className="w-4 h-4" />
+          Back to Home Page
+        </a>
         <button
           onClick={handleLogout}
           className="w-full flex items-center gap-2 text-sm text-slate-500 hover:text-red-400 px-3 py-2 rounded-lg hover:bg-red-500/10 transition-colors"
